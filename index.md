@@ -6,7 +6,7 @@
 ---
 
 ## About Me
-I am a Cybersecurity Engineer specializing in **Detection Engineering, Threat Detection, Cloud Security (AWS), and Software-Defined Networking (SDN) Security**. I focus on building automated, measurable security systems—from CI-validated Sigma detection pipelines to low-latency OpenFlow micro-segmentation and encrypted VoIP traffic fingerprinting.
+I am a Cybersecurity Engineer specializing in **Detection Engineering, Threat Detection, Cloud Security (AWS), and Software-Defined Networking (SDN) Security**. I focus on building automated, measurable security systems from CI-validated Sigma detection pipelines to low-latency OpenFlow micro-segmentation and encrypted VoIP traffic fingerprinting.
 
 ---
 
